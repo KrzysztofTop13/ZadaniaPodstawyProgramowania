@@ -11,10 +11,10 @@ class Czujnik:
 pom=[]
 N=int(input())
 for _ in range(N):
-    nazwa = input()
-    wartosc = float(input())
-    pom1=Czujnik(nazwa,wartosc)
-    print(pom1)
-    pom.append(pom1.__repr__())
+    nazwa, wartosc = input().split(" ")
+    wartosc = float(wartosc)
+    czujnik=Czujnik(nazwa, wartosc)
+    print(czujnik)
+    pom.append(czujnik)
 print(pom)
 print(f"Liczba czujników: {Czujnik.liczba}")
