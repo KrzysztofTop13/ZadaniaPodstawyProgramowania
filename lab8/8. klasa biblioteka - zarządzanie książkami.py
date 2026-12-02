@@ -3,7 +3,7 @@ class Ksiazka:
         self.tytul=tytul
         self.autor=autor
     def __str__ (self):
-        print(f"{self.tytul} - {self.autor}")
+        return(f"{self.tytul} - {self.autor}")
 
 class Biblioteka:
     def __init__ (self, ksiazki=[]):    #ksiazki to lista obiektów klasy Ksiazka
@@ -12,7 +12,7 @@ class Biblioteka:
         self.ksiazki.append(k)
     def szukaj(self, fraza):
         for ksiazka in self.ksiazki:
-            if fraza.lower() == ksiazki.tytul.lower():
+            if fraza.lower() in ksiazka.tytul.lower():
                 print(f"Znaleziono: {ksiazka}")
     def wypisz_wszystkie(self):
         for ksiazka in self.ksiazki:
