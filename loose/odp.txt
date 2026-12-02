@@ -1,0 +1,10 @@
+produkty=[]
+N=int(input())
+for i in range(N):
+    item=input()
+    produkty.append(item)
+for produkt in produkty:
+    produkt=produkt.split()
+print(f"{Produkt:<10}{Cena:>8.2f}")
+print("-")
+for i in range(N):

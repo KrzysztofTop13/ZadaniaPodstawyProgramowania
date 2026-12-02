@@ -1,0 +1,49 @@
+tekst=""
+while True:
+    inp=input()
+    if inp=="":
+        break
+    tekst+=inp+" "
+#ilosc zdań
+ile_zdan=sum(1 for c in tekst if c in '.!?')
+
+# ilosc słów
+for znak in ".?!":
+    tekst=tekst.replace(znak," ")
+ile_slow=len(tekst.split())
+
+#najczestsze słowo
+slowa=tekst.split()
+words={}
+for slowo in slowa:
+    if slowo in words:
+        words[slowo]+=1
+    else:
+        words[slowo]=1
+if ile_slow>0:
+    mostoften=max(words, key=words.get)
+    mostoftennum=max(words.values())
+else:
+    mostoften=""
+    mostoftennum=0
+
+#najdluzsze slowo
+if ile_slow>0:
+    najdl=max(slowa,key=len)
+else:
+    najdl=""
+
+#średnia dl
+suma=0
+for slowo in slowa:
+    suma+=len(slowo)
+if ile_slow>0:
+    srednia=suma/ile_slow
+else:
+    srednia=0
+
+print("Zdania:", ile_zdan)
+print("Słowa:", ile_slow)
+print("Najdłuższe słowo:", najdl)
+print("Najczęstsze słowo:", mostoften, "("+str(mostoftennum)+")")
+print("Średnia długość słowa:", round(srednia,2))
