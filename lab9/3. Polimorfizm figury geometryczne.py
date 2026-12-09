@@ -54,8 +54,23 @@ class Trojkat:
         self.podstawa=int(podstawa)
         self.wysokosc=int(wysokosc)
     def pole(self):
-        return 0,5*podstawa*wysokosc
+        return 0.5*(self.podstawa*self.wysokosc)
     def __str__(self):
-        f"Trojkat (a={self.podstawa}, h={wysokosc})"
-        
+        return f"Trojkat (a={self.podstawa}, h={self.wysokosc})"
+
+def oblicz_pole(a):
+    return a.pole()
+
+a=int(input())
+b=int(input())
+c=int(input())
+d=int(input())
+
+kolo=Kolo(a)
+kwadrat=Kwadrat(b)
+trojkat=Trojkat(c,d)
+
+print(f"{kolo}, pole: {oblicz_pole(kolo):.2f}")
+print(f"{kwadrat}, pole: {oblicz_pole(kwadrat):.2f}")
+print(f"{trojkat}, pole: {oblicz_pole(trojkat):.2f}")
 
