@@ -11,3 +11,28 @@
 #- __new__(mcs, name, bases, namespace): namespace to słownik atrybutów klasy; na końcu zwróć super().__new__(mcs, name, bases, namespace).
 #
 #Program nie pobiera danych.
+
+class WymaganeAtrybuty(type):
+    def __new__ (mcs, name, bases, namespace):
+        if name != "Czujnik":
+            for atrybut in ["jednostka", "zakres"]:
+                if atrybut not in namespace:
+                    raise TypeError (f"Klasa {name} nie ma atrybutu: {atrybut}")
+        return super().__new__(mcs, name, bases, namespace)
+    
+class Czujnik(metaclass=WymaganeAtrybuty):
+    pass
+
+class Termometr(Czujnik):
+    jednostka="°C"
+    zakres=(-40,125)
+print("Klasa Termometr utworzona")
+
+try:
+    class Higrometr(Czujnik):
+        jednostka="%"
+except TypeError as e:
+    print(f"Błąd definicji klasy: {e}")
+
+termometr=Termometr()
+print(f"Termometr: jednostka {termometr.jednostka}, zakres {termometr.zakres}")
