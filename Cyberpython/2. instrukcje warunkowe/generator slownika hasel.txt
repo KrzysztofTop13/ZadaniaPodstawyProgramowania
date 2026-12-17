@@ -1,0 +1,8 @@
+Pentesterzy używają słowników haseł do ataków słownikowych. Twoje zadanie to wygenerowanie prostego słownika łącząc bazowe słowa z latami. Użyj dwóch zagnieżdżonych pętli `for`: zewnętrzna po słowach, wewnętrzna po latach. Wypisz każdą kombinację w formacie `slowo+rok` (bez separatora).
+
+Wskazówka: Edytor jest już wypełniony kodem startowym z potrzebnymi danymi — dopisz swoje rozwiązanie poniżej.
+
+
+slowa = ["cyber", "admin", "root"]
+lata = [2023, 2024, 2025]
+# Twój kod poniżej — wypisz wszystkie kombinacje slowo+rok

@@ -1,0 +1,19 @@
+Napisz program, który pobierze liczbę bajtów i przeliczy ją na KB, MB i GB.
+
+Wyjaśnienie:
+- 1 KB = 1024 bajtów
+- 1 MB = 1024 KB = 1 048 576 bajtów
+- 1 GB = 1024 MB = 1 073 741 824 bajtów
+- Znajomość przeliczania jednostek danych jest kluczowa przy analizie logów i ruchu sieciowego.
+
+Format wyjścia (każda wartość zaokrąglona funkcją round(x, 2)):
+X KB
+X MB
+X GB
+
+Przykład:
+Wejście: 1073741824
+Wyjście:
+1048576.0 KB
+1024.0 MB
+1.0 GB

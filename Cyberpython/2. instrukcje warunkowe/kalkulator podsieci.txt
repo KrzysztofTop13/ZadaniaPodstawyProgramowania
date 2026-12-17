@@ -1,0 +1,8 @@
+Planowanie ataku wymaga znajomości rozkładu sieci. Dla każdego prefiksu CIDR oblicz liczbę użytecznych hostów według wzoru: 2^(32 − prefiks) − 2 (odejmujemy adres sieci i broadcast). Wypisz wynik w formacie `/24 -> 254`. Użyj operatora potęgowania `**`.
+
+Wskazówka: Edytor jest już wypełniony kodem startowym z potrzebnymi danymi — dopisz swoje rozwiązanie poniżej.
+
+
+prefiksy = [24, 28, 30]
+# Twój kod poniżej — dla każdego prefiksu oblicz 2**(32-prefiks)-2
+# i wypisz: /24 -> 254

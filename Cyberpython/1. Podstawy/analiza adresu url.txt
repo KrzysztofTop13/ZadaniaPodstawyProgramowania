@@ -1,0 +1,22 @@
+Program pobierze adres URL i wypisze jego podstawową charakterystykę, korzystając wyłącznie z metod napisów:
+Adres: [URL zapisany małymi literami]
+Szyfrowane (https): [True/False — czy adres zaczyna się od https://]
+Liczba ukośników: [liczba znaków '/']
+Pozycja parametrów: [pozycja znaku '?' albo -1, gdy go brak]
+Wersja https: [adres, w którym 'http://' zamieniono na 'https://']
+Plik PHP: [True/False — czy adres kończy się na .php]
+
+Wyjaśnienie:
+- lower() ujednolica wielkość liter — sprawdzaj adres już po tej zamianie.
+- startswith() i endswith() zwracają True/False.
+- count('/') zlicza znaki, find('?') zwraca pozycję lub -1, replace() zamienia fragment napisu.
+
+Przykład:
+Wejście: HTTP://Example.com/Panel/Login.php
+Wyjście:
+Adres: http://example.com/panel/login.php
+Szyfrowane (https): False
+Liczba ukośników: 4
+Pozycja parametrów: -1
+Wersja https: https://example.com/panel/login.php
+Plik PHP: True

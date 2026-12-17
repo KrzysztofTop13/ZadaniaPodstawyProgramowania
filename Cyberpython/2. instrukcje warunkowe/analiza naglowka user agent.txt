@@ -1,0 +1,21 @@
+Napisz program, który przeanalizuje nagłówek HTTP User-Agent i wypisze informacje o przeglądarce.
+
+Program rozpoznaje:
+- 'Chrome' → 'Przeglądarka: Google Chrome'
+- 'Firefox' → 'Przeglądarka: Mozilla Firefox'
+- 'Safari' (ale nie Chrome) → 'Przeglądarka: Safari'
+- 'Edge' → 'Przeglądarka: Microsoft Edge'
+- 'curl' → '[UWAGA] Narzędzie: curl (nie przeglądarka)'
+- 'python-requests' → '[UWAGA] Narzędzie: Python requests (bot/skrypt)'
+- Inne → 'Nierozpoznany User-Agent'
+
+Wyjaśnienie:
+- User-Agent to nagłówek HTTP identyfikujący klienta.
+- Analiza User-Agent pomaga wykrywać boty, skanery i narzędzia automatyczne.
+- Uwaga: Chrome zawiera też 'Safari' w User-Agent, dlatego kolejność sprawdzania ma znaczenie.
+
+Przykład:
+Wejście: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 Chrome/91.0
+Wyjście: Przeglądarka: Google Chrome
+
+Wskazówka: ua = input(). if 'curl' in ua.lower(): ... elif 'python-requests' in ua.lower(): ... elif 'Edge' in ua: ... elif 'Chrome' in ua: ... elif 'Safari' in ua: ... elif 'Firefox' in ua: ...

@@ -1,0 +1,23 @@
+Program pobierze trzy wartości (każda w osobnej linii): identyfikator zgłoszenia, nazwę hosta i poziom ważności. Wypisze nagłówek zgłoszenia BEZ łączenia napisów operatorem +, korzystając wyłącznie z parametrów funkcji print():
+
+Linia 1 — trzy wartości rozdzielone separatorem ' | ':
+INC-104 | srv-web01 | WYSOKI
+Linia 2 — dwa polecenia print, które razem dadzą jedną linię (parametr end):
+Status: NOWE
+Linia 3 — poziom ważności zapisany wielkimi literami i nazwa hosta małymi literami, rozdzielone ' @ ':
+WYSOKI @ srv-web01
+
+Wyjaśnienie:
+- sep='...' zmienia separator między argumentami print().
+- end='...' zmienia zakończenie linii (domyślnie znak nowej linii), więc kolejny print pisze dalej w tej samej linii.
+- upper() i lower() zwracają napis zapisany wielkimi lub małymi literami.
+
+Przykład:
+Wejście:
+INC-104
+SRV-WEB01
+wysoki
+Wyjście:
+INC-104 | SRV-WEB01 | wysoki
+Status: NOWE
+WYSOKI @ srv-web01
